@@ -1,0 +1,1 @@
+1. Download file dari halaman release sesuai platform yang diinginkan
