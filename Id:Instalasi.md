@@ -1,1 +1,1 @@
-1. Download file dari halaman release sesuai platform yang diinginkan
+1. Download file dari halaman [release](https://github.com/mfaizudd/RuangTigaDimensi/releases)sesuai platform yang diinginkan
